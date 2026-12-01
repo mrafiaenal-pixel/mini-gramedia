@@ -12,6 +12,7 @@ class SubscriptionPackage extends Model
         'description',
         'color',
         'price',
+        'subscription_package_id',
     ];
 
     public function subscriptionPackageBooks(): HasMany

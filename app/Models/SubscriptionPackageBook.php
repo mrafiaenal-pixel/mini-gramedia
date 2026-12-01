@@ -6,7 +6,8 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
-#[Fillable(['book_id' , 'subscription_package_user_id' , ])]
+
+#[Fillable(['book_id', 'subscription_package_id',])]
 class SubscriptionPackageBook extends Model
 {
     //

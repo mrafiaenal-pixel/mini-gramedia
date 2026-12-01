@@ -20,7 +20,7 @@ return new class extends Migration
             $table->string('language');
             $table->string('publisher');
             $table->string('writer');
-            $table->date('release_date');
+            $table->date('released_date');
             $table->integer('page_of_book');
             $table->foreignId('book_category_id')->constrained('book_categories')->onDelete('cascade');
 
@@ -31,7 +31,7 @@ return new class extends Migration
 // add_to_nametable_table
 // change_in_nametable_table
 // drop_to_nametable_table
-// create_to_nametable_table    
+// create_to_nametable_table
 
 
     /**

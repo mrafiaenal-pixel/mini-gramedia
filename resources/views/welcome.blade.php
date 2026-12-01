@@ -218,7 +218,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -232,7 +233,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>
@@ -244,7 +246,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -258,7 +261,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>
@@ -270,7 +274,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -284,7 +289,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>
@@ -296,7 +302,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -310,7 +317,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>
@@ -322,7 +330,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -336,7 +345,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>
@@ -348,7 +358,8 @@
                         <div class="row row-0 flex-fill">
                             <div class="col-md-3">
                                 <a href="#">
-                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg" alt="card-side-image" class="w-100 h-100 object-cover">
+                                    <img src="https://marketplace.canva.com/EAFersXpW3g/1/0/1003w/canva-blue-and-white-modern-business-book-cover-cfxNJXYre8I.jpg"
+                                        alt="card-side-image" class="w-100 h-100 object-cover">
                                 </a>
                             </div>
                             <div class="col">
@@ -362,7 +373,8 @@
                                     </div>
                                     <div class="d-flex align-items-center pt-4 mt-auto">
                                         <h3><span class="text-decoration-line-through text-secondary">Rp 50.000</span>
-                                        <span class="text-dark">Rp 0</span></h3>
+                                            <span class="text-dark">Rp 0</span>
+                                        </h3>
                                     </div>
                                 </div>
                             </div>

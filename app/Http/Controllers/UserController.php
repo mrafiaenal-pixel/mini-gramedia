@@ -7,6 +7,10 @@ use Illuminate\Support\Facades\Hash;
 use App\Models\User;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Validation\Rules\Password;
+use App\Models\Checkout;
+use App\Models\CheckoutBook;
+use App\Models\SubscriptionPackageUser;
+use App\Models\BookCategory;
 
 class UserController extends Controller
 {
@@ -83,5 +87,78 @@ class UserController extends Controller
 
         $request->session()->regenerateToken();
         return redirect()->route('home')->with('success', 'Berhasil logout');
+    }
+    public function adminDashboard()
+    {
+        $bookCategories = BookCategory::latest()->limit(10)->withCount('books')->get();
+        $labels = $bookCategories->pluck('name');
+        $data   = $bookCategories->pluck('books_count');
+
+        // Filter Tahun Ini (Agar sinkron dengan grafik)
+        $currentYear = now()->year;
+
+        $totalPembelian = Checkout::whereIn('status', ['paid', 'Done'])
+            ->whereYear('created_at', $currentYear)
+            ->count();
+
+        $totalLangganan = SubscriptionPackageUser::whereYear('created_at', $currentYear)->count();
+
+        $totalBuku = CheckoutBook::whereHas('checkout', function ($q) use ($currentYear) {
+            $q->whereIn('status', ['paid', 'Done'])
+                ->whereYear('created_at', $currentYear);
+        })->count();
+
+        $labelsPembeli = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+
+        // PERBAIKAN: Ubah User:: menjadi Checkout:: dan hapus whereHas
+        $perBulan = Checkout::selectRaw('MONTH(created_at) as bulan, COUNT(*) as total')
+            ->whereIn('status', ['paid', 'Done'])
+            ->whereYear('created_at', $currentYear)
+            ->groupBy('bulan')
+            ->pluck('total', 'bulan');
+
+        $dataPembeli = collect(range(1, 12))
+            ->map(fn($b) => (int) ($perBulan[$b] ?? 0))
+            ->all();
+
+        return view('admin.dashboard', compact(
+            'totalBuku',
+            'totalLangganan',
+            'totalPembelian',
+            'labels',
+            'data',
+            'labelsPembeli',
+            'dataPembeli'
+        ));
+    }
+    public function profile(Request $request)
+    {
+        $user = Auth::user();
+        $bookCount = CheckoutBook::whereHas('checkout', function ($query) use ($user) {
+            $query->where('user_id', $user->id)
+                ->whereIn('status', ['paid', 'Done']);
+        })->count();
+        $subscriptionCount = SubscriptionPackageUser::where('user_id', $user->id)->count();
+
+        $filter = $request->get('filter', 'paket_langganan');
+
+        $subscriptionTransactions = SubscriptionPackageUser::with('subscriptionPackage')
+            ->where('user_id', $user->id)
+            ->latest()
+            ->get();
+
+        $bookTransactions = Checkout::with(['checkoutBooks.book', 'checkoutBooks.subscriptionPackage'])
+            ->where('user_id', $user->id)
+            ->latest()
+            ->get();
+
+        return view('user.profile', compact(
+            'user',
+            'bookCount',
+            'subscriptionCount',
+            'filter',
+            'subscriptionTransactions',
+            'bookTransactions'
+        ));
     }
 }

@@ -16,6 +16,11 @@ return Application::configure(basePath: dirname(__DIR__))
             'isLoggedIn' => App\Http\Middleware\IsLoggedIn::class,
             'isGuest' => App\Http\Middleware\IsGuest::class,
             'IsAdmin' => App\Http\Middleware\isAdmin::class,
+            $middleware->preventRequestForgery(
+                [
+                    'except' => 'payment/midtrans-notification',
+                ]
+            )
         ]);
         //mendaftarkan middleware global
     })
